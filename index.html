@@ -21,24 +21,13 @@ h1{font-size:26px;margin:18px 0 6px;letter-spacing:.02em}
 <h1>キャップアーカイブ<br>CapsArchive</h1>
 <span class="tag">🧢 帽子専門</span>
 <p class="bio">US・EU限定キャップコレクター<br>欲しい帽子は写真でDM｜国内困難も相談可<br>個人所有の中古品を放出中・非喫煙／ペットなし</p>
-<a class="btn" href="https://jp.mercari.com/user/profile/351092012" onclick="return openApp('mercari://user/profile/351092012',this.href)">メルカリ<small>Mercari で出品中</small></a>
+<a class="btn" href="https://jp.mercari.com/user/profile/351092012">メルカリ<small>Mercari で出品中</small></a>
 <a class="btn" href="https://paypayfleamarket.yahoo.co.jp/user/p63976871">Yahoo!フリマ<small>PayPayフリマで出品中</small></a>
-<a class="btn" href="https://fril.jp/shop/d297113168fdd0c4ffc0ad4733ea5205" onclick="return openApp('fril://shop/d297113168fdd0c4ffc0ad4733ea5205',this.href)">楽天ラクマ<small>ラクマで出品中</small></a>
+<a class="btn" href="https://fril.jp/shop/d297113168fdd0c4ffc0ad4733ea5205">楽天ラクマ<small>ラクマで出品中</small></a>
 <div class="sns">
 <a href="https://x.com/CapsArchiveJP">X</a>
 <a href="https://www.instagram.com/capsarchive_japan">Instagram</a>
 <a href="https://www.tiktok.com/@capsarchive_japan">TikTok</a>
 </div>
 <p class="foot">※各ブランドとは無関係の個人出品です<br>© CapsArchive Tokyo</p>
-</div><script>
-function openApp(app,web){
-  if(!/iPhone|iPad|Android/.test(navigator.userAgent))return true;
-  var t=Date.now(),done=false;
-  function hide(){done=true}
-  document.addEventListener('visibilitychange',hide,{once:true});
-  window.addEventListener('pagehide',hide,{once:true});
-  location.href=app;
-  setTimeout(function(){if(!done&&Date.now()-t<2000)location.href=web},1200);
-  return false;
-}
-</script></body></html>
+</div></body></html>
